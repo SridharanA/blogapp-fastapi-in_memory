@@ -20,8 +20,8 @@ This is a simple BlogApp API built using FastAPI.
 1. **Clone the repository**
 
     ```sh
-    git clone https://github.com/Sridharan237/blogapp-api-fastapi.git
-    cd blogapp-api-fastapi
+    git clone https://github.com/SridharanA/blogapp-fastapi-in_memory.git
+    cd blogapp-fastapi-in_memory
     ```
 
 2. **Install the dependencies**
@@ -50,4 +50,3 @@ FastAPI automatically generates interactive API documentation:
 ## Project Structure
 
 - **main.py**
-
